@@ -3140,7 +3140,6 @@ const en: BaseTranslation = {
       orderPhysicalCard: "Order physical card",
       addToGooglePay: "Add to Google Pay",
       replaceCard: "Replace card",
-      contactSupport: "Contact support",
       termsAndConditions: "Card Terms & Conditions",
       privacyPolicy: "Card Privacy Policy",
       closeCardAccount: "Close card account",
